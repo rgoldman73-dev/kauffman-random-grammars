@@ -1,0 +1,16 @@
+name = "kauffman_random_grammars"
+version = "0.2.0"
+defaultTargets = ["RandomGrammars", "ExtendedRandomGrammars"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "RandomGrammars"
+roots = ["RandomGrammars"]
+
+[[lean_lib]]
+name = "ExtendedRandomGrammars"
+roots = ["ExtendedRandomGrammars"]

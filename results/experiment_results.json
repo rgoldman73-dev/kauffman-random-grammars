@@ -1,0 +1,1484 @@
+{
+  "runtime_sec": 3.429,
+  "exp1_balanced_percolation": {
+    "n_trials": 80,
+    "series": [
+      {
+        "label": "L=7, l=4 (M_c=4.0)",
+        "L": 7,
+        "l": 4,
+        "M_c": 4.0,
+        "points": [
+          {
+            "M": 1,
+            "d_bar": 0.25,
+            "p_mushroom": 0.0,
+            "mean_core_frac": 0.0,
+            "mean_founder_regen": 0.0,
+            "mean_closure_size": 2.61
+          },
+          {
+            "M": 2,
+            "d_bar": 0.5,
+            "p_mushroom": 0.0125,
+            "mean_core_frac": 0.0078,
+            "mean_founder_regen": 0.0187,
+            "mean_closure_size": 3.91
+          },
+          {
+            "M": 3,
+            "d_bar": 0.75,
+            "p_mushroom": 0.125,
+            "mean_core_frac": 0.0588,
+            "mean_founder_regen": 0.05,
+            "mean_closure_size": 5.96
+          },
+          {
+            "M": 4,
+            "d_bar": 1.0,
+            "p_mushroom": 0.1875,
+            "mean_core_frac": 0.0813,
+            "mean_founder_regen": 0.0813,
+            "mean_closure_size": 12.45
+          },
+          {
+            "M": 5,
+            "d_bar": 1.25,
+            "p_mushroom": 0.4125,
+            "mean_core_frac": 0.1926,
+            "mean_founder_regen": 0.225,
+            "mean_closure_size": 23.57
+          },
+          {
+            "M": 6,
+            "d_bar": 1.5,
+            "p_mushroom": 0.575,
+            "mean_core_frac": 0.2886,
+            "mean_founder_regen": 0.2938,
+            "mean_closure_size": 36.17
+          },
+          {
+            "M": 8,
+            "d_bar": 2.0,
+            "p_mushroom": 0.8125,
+            "mean_core_frac": 0.5597,
+            "mean_founder_regen": 0.5813,
+            "mean_closure_size": 74.55
+          },
+          {
+            "M": 10,
+            "d_bar": 2.5,
+            "p_mushroom": 0.9375,
+            "mean_core_frac": 0.7687,
+            "mean_founder_regen": 0.8,
+            "mean_closure_size": 101.6
+          },
+          {
+            "M": 12,
+            "d_bar": 3.0,
+            "p_mushroom": 1.0,
+            "mean_core_frac": 0.9168,
+            "mean_founder_regen": 0.9,
+            "mean_closure_size": 115.06
+          }
+        ]
+      },
+      {
+        "label": "L=8, l=4 (M_c=3.2)",
+        "L": 8,
+        "l": 4,
+        "M_c": 3.2,
+        "points": [
+          {
+            "M": 1,
+            "d_bar": 0.312,
+            "p_mushroom": 0.0,
+            "mean_core_frac": 0.0,
+            "mean_founder_regen": 0.0,
+            "mean_closure_size": 2.85
+          },
+          {
+            "M": 2,
+            "d_bar": 0.625,
+            "p_mushroom": 0.0125,
+            "mean_core_frac": 0.0067,
+            "mean_founder_regen": 0.0125,
+            "mean_closure_size": 5.24
+          },
+          {
+            "M": 3,
+            "d_bar": 0.938,
+            "p_mushroom": 0.0375,
+            "mean_core_frac": 0.0193,
+            "mean_founder_regen": 0.0125,
+            "mean_closure_size": 7.96
+          },
+          {
+            "M": 4,
+            "d_bar": 1.25,
+            "p_mushroom": 0.2125,
+            "mean_core_frac": 0.1011,
+            "mean_founder_regen": 0.0938,
+            "mean_closure_size": 23.51
+          },
+          {
+            "M": 5,
+            "d_bar": 1.562,
+            "p_mushroom": 0.5,
+            "mean_core_frac": 0.2841,
+            "mean_founder_regen": 0.2625,
+            "mean_closure_size": 63.15
+          },
+          {
+            "M": 6,
+            "d_bar": 1.875,
+            "p_mushroom": 0.725,
+            "mean_core_frac": 0.4472,
+            "mean_founder_regen": 0.45,
+            "mean_closure_size": 95.8
+          },
+          {
+            "M": 8,
+            "d_bar": 2.5,
+            "p_mushroom": 0.875,
+            "mean_core_frac": 0.669,
+            "mean_founder_regen": 0.7063,
+            "mean_closure_size": 171.3
+          },
+          {
+            "M": 10,
+            "d_bar": 3.125,
+            "p_mushroom": 1.0,
+            "mean_core_frac": 0.8856,
+            "mean_founder_regen": 0.8938,
+            "mean_closure_size": 217.86
+          }
+        ]
+      },
+      {
+        "label": "L=8, l=5 (M_c=8.0)",
+        "L": 8,
+        "l": 5,
+        "M_c": 8.0,
+        "points": [
+          {
+            "M": 2,
+            "d_bar": 0.25,
+            "p_mushroom": 0.0,
+            "mean_core_frac": 0.0,
+            "mean_founder_regen": 0.0,
+            "mean_closure_size": 2.77
+          },
+          {
+            "M": 4,
+            "d_bar": 0.5,
+            "p_mushroom": 0.0,
+            "mean_core_frac": 0.0,
+            "mean_founder_regen": 0.0,
+            "mean_closure_size": 3.51
+          },
+          {
+            "M": 6,
+            "d_bar": 0.75,
+            "p_mushroom": 0.025,
+            "mean_core_frac": 0.0069,
+            "mean_founder_regen": 0.0375,
+            "mean_closure_size": 6.39
+          },
+          {
+            "M": 8,
+            "d_bar": 1.0,
+            "p_mushroom": 0.2375,
+            "mean_core_frac": 0.0685,
+            "mean_founder_regen": 0.075,
+            "mean_closure_size": 18.9
+          },
+          {
+            "M": 10,
+            "d_bar": 1.25,
+            "p_mushroom": 0.4125,
+            "mean_core_frac": 0.1908,
+            "mean_founder_regen": 0.15,
+            "mean_closure_size": 38.79
+          },
+          {
+            "M": 12,
+            "d_bar": 1.5,
+            "p_mushroom": 0.6125,
+            "mean_core_frac": 0.3267,
+            "mean_founder_regen": 0.3875,
+            "mean_closure_size": 78.44
+          },
+          {
+            "M": 16,
+            "d_bar": 2.0,
+            "p_mushroom": 0.9,
+            "mean_core_frac": 0.6663,
+            "mean_founder_regen": 0.7063,
+            "mean_closure_size": 174.78
+          },
+          {
+            "M": 20,
+            "d_bar": 2.5,
+            "p_mushroom": 0.975,
+            "mean_core_frac": 0.8509,
+            "mean_founder_regen": 0.8625,
+            "mean_closure_size": 220.29
+          },
+          {
+            "M": 24,
+            "d_bar": 3.0,
+            "p_mushroom": 1.0,
+            "mean_core_frac": 0.9357,
+            "mean_founder_regen": 0.9437,
+            "mean_closure_size": 238.62
+          }
+        ]
+      }
+    ]
+  },
+  "exp2_2d_phase_diagram": {
+    "lhs_len": 3,
+    "delta": 1,
+    "founder_size": 2,
+    "founder_len": 5,
+    "n_trials": 40,
+    "Ms": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      12
+    ],
+    "p_expands": [
+      0.0,
+      0.15,
+      0.3,
+      0.45,
+      0.6,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "peak_finite_mushroom": {
+      "p": 0.125,
+      "M": 10,
+      "p_expand": 0.3
+    },
+    "grid": [
+      [
+        {
+          "M": 1,
+          "p_expand": 0.0,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.0,
+          "mean_redundancy": 0.708
+        },
+        {
+          "M": 2,
+          "p_expand": 0.0,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.0,
+          "mean_redundancy": 0.775
+        },
+        {
+          "M": 3,
+          "p_expand": 0.0,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.0,
+          "mean_redundancy": 0.918
+        },
+        {
+          "M": 4,
+          "p_expand": 0.0,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.0,
+          "mean_redundancy": 1.043
+        },
+        {
+          "M": 5,
+          "p_expand": 0.0,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.0,
+          "mean_redundancy": 1.194
+        },
+        {
+          "M": 6,
+          "p_expand": 0.0,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.0,
+          "mean_redundancy": 1.204
+        },
+        {
+          "M": 8,
+          "p_expand": 0.0,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.0,
+          "mean_redundancy": 1.494
+        },
+        {
+          "M": 10,
+          "p_expand": 0.0,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.0,
+          "mean_redundancy": 1.781
+        },
+        {
+          "M": 12,
+          "p_expand": 0.0,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.0,
+          "mean_redundancy": 2.084
+        }
+      ],
+      [
+        {
+          "M": 1,
+          "p_expand": 0.15,
+          "fracs": {
+            "DEAD_EGG": 1.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.05,
+          "mean_redundancy": 0.55
+        },
+        {
+          "M": 2,
+          "p_expand": 0.15,
+          "fracs": {
+            "DEAD_EGG": 0.95,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.05,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.05,
+          "mean_redundancy": 0.886
+        },
+        {
+          "M": 3,
+          "p_expand": 0.15,
+          "fracs": {
+            "DEAD_EGG": 0.975,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.025,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.025,
+          "mean_redundancy": 1.01
+        },
+        {
+          "M": 4,
+          "p_expand": 0.15,
+          "fracs": {
+            "DEAD_EGG": 0.825,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.125,
+            "INFINITE_MUSHROOM": 0.05
+          },
+          "witness_frac": 0.125,
+          "mean_redundancy": 1.247
+        },
+        {
+          "M": 5,
+          "p_expand": 0.15,
+          "fracs": {
+            "DEAD_EGG": 0.675,
+            "FINITE_MUSHROOM": 0.075,
+            "PURE_JET": 0.1,
+            "INFINITE_MUSHROOM": 0.15
+          },
+          "witness_frac": 0.225,
+          "mean_redundancy": 1.381
+        },
+        {
+          "M": 6,
+          "p_expand": 0.15,
+          "fracs": {
+            "DEAD_EGG": 0.675,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.025,
+            "INFINITE_MUSHROOM": 0.275
+          },
+          "witness_frac": 0.2,
+          "mean_redundancy": 1.566
+        },
+        {
+          "M": 8,
+          "p_expand": 0.15,
+          "fracs": {
+            "DEAD_EGG": 0.4,
+            "FINITE_MUSHROOM": 0.075,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.525
+          },
+          "witness_frac": 0.325,
+          "mean_redundancy": 2.248
+        },
+        {
+          "M": 10,
+          "p_expand": 0.15,
+          "fracs": {
+            "DEAD_EGG": 0.325,
+            "FINITE_MUSHROOM": 0.05,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.625
+          },
+          "witness_frac": 0.525,
+          "mean_redundancy": 2.654
+        },
+        {
+          "M": 12,
+          "p_expand": 0.15,
+          "fracs": {
+            "DEAD_EGG": 0.25,
+            "FINITE_MUSHROOM": 0.075,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.675
+          },
+          "witness_frac": 0.4,
+          "mean_redundancy": 3.461
+        }
+      ],
+      [
+        {
+          "M": 1,
+          "p_expand": 0.3,
+          "fracs": {
+            "DEAD_EGG": 0.875,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.125,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.175,
+          "mean_redundancy": 0.599
+        },
+        {
+          "M": 2,
+          "p_expand": 0.3,
+          "fracs": {
+            "DEAD_EGG": 0.925,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.075,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.175,
+          "mean_redundancy": 0.793
+        },
+        {
+          "M": 3,
+          "p_expand": 0.3,
+          "fracs": {
+            "DEAD_EGG": 0.775,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.2,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.2,
+          "mean_redundancy": 1.168
+        },
+        {
+          "M": 4,
+          "p_expand": 0.3,
+          "fracs": {
+            "DEAD_EGG": 0.7,
+            "FINITE_MUSHROOM": 0.075,
+            "PURE_JET": 0.1,
+            "INFINITE_MUSHROOM": 0.125
+          },
+          "witness_frac": 0.2,
+          "mean_redundancy": 1.16
+        },
+        {
+          "M": 5,
+          "p_expand": 0.3,
+          "fracs": {
+            "DEAD_EGG": 0.5,
+            "FINITE_MUSHROOM": 0.1,
+            "PURE_JET": 0.05,
+            "INFINITE_MUSHROOM": 0.35
+          },
+          "witness_frac": 0.4,
+          "mean_redundancy": 1.531
+        },
+        {
+          "M": 6,
+          "p_expand": 0.3,
+          "fracs": {
+            "DEAD_EGG": 0.475,
+            "FINITE_MUSHROOM": 0.05,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.475
+          },
+          "witness_frac": 0.475,
+          "mean_redundancy": 1.831
+        },
+        {
+          "M": 8,
+          "p_expand": 0.3,
+          "fracs": {
+            "DEAD_EGG": 0.225,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.75
+          },
+          "witness_frac": 0.55,
+          "mean_redundancy": 2.382
+        },
+        {
+          "M": 10,
+          "p_expand": 0.3,
+          "fracs": {
+            "DEAD_EGG": 0.15,
+            "FINITE_MUSHROOM": 0.125,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.725
+          },
+          "witness_frac": 0.4,
+          "mean_redundancy": 2.704
+        },
+        {
+          "M": 12,
+          "p_expand": 0.3,
+          "fracs": {
+            "DEAD_EGG": 0.025,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.95
+          },
+          "witness_frac": 0.775,
+          "mean_redundancy": 3.4
+        }
+      ],
+      [
+        {
+          "M": 1,
+          "p_expand": 0.45,
+          "fracs": {
+            "DEAD_EGG": 0.925,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.075,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.1,
+          "mean_redundancy": 0.65
+        },
+        {
+          "M": 2,
+          "p_expand": 0.45,
+          "fracs": {
+            "DEAD_EGG": 0.775,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.2,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.275,
+          "mean_redundancy": 0.932
+        },
+        {
+          "M": 3,
+          "p_expand": 0.45,
+          "fracs": {
+            "DEAD_EGG": 0.65,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.225,
+            "INFINITE_MUSHROOM": 0.125
+          },
+          "witness_frac": 0.425,
+          "mean_redundancy": 1.171
+        },
+        {
+          "M": 4,
+          "p_expand": 0.45,
+          "fracs": {
+            "DEAD_EGG": 0.45,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.2,
+            "INFINITE_MUSHROOM": 0.325
+          },
+          "witness_frac": 0.35,
+          "mean_redundancy": 1.475
+        },
+        {
+          "M": 5,
+          "p_expand": 0.45,
+          "fracs": {
+            "DEAD_EGG": 0.325,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.175,
+            "INFINITE_MUSHROOM": 0.475
+          },
+          "witness_frac": 0.475,
+          "mean_redundancy": 1.632
+        },
+        {
+          "M": 6,
+          "p_expand": 0.45,
+          "fracs": {
+            "DEAD_EGG": 0.225,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.075,
+            "INFINITE_MUSHROOM": 0.675
+          },
+          "witness_frac": 0.6,
+          "mean_redundancy": 2.04
+        },
+        {
+          "M": 8,
+          "p_expand": 0.45,
+          "fracs": {
+            "DEAD_EGG": 0.075,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.925
+          },
+          "witness_frac": 0.775,
+          "mean_redundancy": 2.394
+        },
+        {
+          "M": 10,
+          "p_expand": 0.45,
+          "fracs": {
+            "DEAD_EGG": 0.05,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 0.925
+          },
+          "witness_frac": 0.825,
+          "mean_redundancy": 2.763
+        },
+        {
+          "M": 12,
+          "p_expand": 0.45,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 1.0
+          },
+          "witness_frac": 0.825,
+          "mean_redundancy": 3.22
+        }
+      ],
+      [
+        {
+          "M": 1,
+          "p_expand": 0.6,
+          "fracs": {
+            "DEAD_EGG": 0.9,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.1,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.175,
+          "mean_redundancy": 0.65
+        },
+        {
+          "M": 2,
+          "p_expand": 0.6,
+          "fracs": {
+            "DEAD_EGG": 0.775,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.175,
+            "INFINITE_MUSHROOM": 0.025
+          },
+          "witness_frac": 0.275,
+          "mean_redundancy": 0.802
+        },
+        {
+          "M": 3,
+          "p_expand": 0.6,
+          "fracs": {
+            "DEAD_EGG": 0.675,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.275,
+            "INFINITE_MUSHROOM": 0.025
+          },
+          "witness_frac": 0.375,
+          "mean_redundancy": 1.057
+        },
+        {
+          "M": 4,
+          "p_expand": 0.6,
+          "fracs": {
+            "DEAD_EGG": 0.375,
+            "FINITE_MUSHROOM": 0.05,
+            "PURE_JET": 0.4,
+            "INFINITE_MUSHROOM": 0.175
+          },
+          "witness_frac": 0.55,
+          "mean_redundancy": 1.394
+        },
+        {
+          "M": 5,
+          "p_expand": 0.6,
+          "fracs": {
+            "DEAD_EGG": 0.125,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.35,
+            "INFINITE_MUSHROOM": 0.5
+          },
+          "witness_frac": 0.7,
+          "mean_redundancy": 1.753
+        },
+        {
+          "M": 6,
+          "p_expand": 0.6,
+          "fracs": {
+            "DEAD_EGG": 0.15,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.125,
+            "INFINITE_MUSHROOM": 0.7
+          },
+          "witness_frac": 0.65,
+          "mean_redundancy": 1.927
+        },
+        {
+          "M": 8,
+          "p_expand": 0.6,
+          "fracs": {
+            "DEAD_EGG": 0.05,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.125,
+            "INFINITE_MUSHROOM": 0.8
+          },
+          "witness_frac": 0.825,
+          "mean_redundancy": 2.151
+        },
+        {
+          "M": 10,
+          "p_expand": 0.6,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.0,
+            "INFINITE_MUSHROOM": 1.0
+          },
+          "witness_frac": 0.9,
+          "mean_redundancy": 2.525
+        },
+        {
+          "M": 12,
+          "p_expand": 0.6,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.025,
+            "INFINITE_MUSHROOM": 0.975
+          },
+          "witness_frac": 0.9,
+          "mean_redundancy": 2.822
+        }
+      ],
+      [
+        {
+          "M": 1,
+          "p_expand": 0.75,
+          "fracs": {
+            "DEAD_EGG": 0.925,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.075,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.2,
+          "mean_redundancy": 0.474
+        },
+        {
+          "M": 2,
+          "p_expand": 0.75,
+          "fracs": {
+            "DEAD_EGG": 0.75,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.25,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.325,
+          "mean_redundancy": 0.968
+        },
+        {
+          "M": 3,
+          "p_expand": 0.75,
+          "fracs": {
+            "DEAD_EGG": 0.4,
+            "FINITE_MUSHROOM": 0.05,
+            "PURE_JET": 0.5,
+            "INFINITE_MUSHROOM": 0.05
+          },
+          "witness_frac": 0.525,
+          "mean_redundancy": 1.255
+        },
+        {
+          "M": 4,
+          "p_expand": 0.75,
+          "fracs": {
+            "DEAD_EGG": 0.225,
+            "FINITE_MUSHROOM": 0.025,
+            "PURE_JET": 0.5,
+            "INFINITE_MUSHROOM": 0.25
+          },
+          "witness_frac": 0.65,
+          "mean_redundancy": 1.464
+        },
+        {
+          "M": 5,
+          "p_expand": 0.75,
+          "fracs": {
+            "DEAD_EGG": 0.25,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.35,
+            "INFINITE_MUSHROOM": 0.4
+          },
+          "witness_frac": 0.65,
+          "mean_redundancy": 1.607
+        },
+        {
+          "M": 6,
+          "p_expand": 0.75,
+          "fracs": {
+            "DEAD_EGG": 0.1,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.375,
+            "INFINITE_MUSHROOM": 0.525
+          },
+          "witness_frac": 0.9,
+          "mean_redundancy": 1.821
+        },
+        {
+          "M": 8,
+          "p_expand": 0.75,
+          "fracs": {
+            "DEAD_EGG": 0.05,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.225,
+            "INFINITE_MUSHROOM": 0.725
+          },
+          "witness_frac": 0.875,
+          "mean_redundancy": 2.083
+        },
+        {
+          "M": 10,
+          "p_expand": 0.75,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.05,
+            "INFINITE_MUSHROOM": 0.95
+          },
+          "witness_frac": 0.975,
+          "mean_redundancy": 2.25
+        },
+        {
+          "M": 12,
+          "p_expand": 0.75,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.075,
+            "INFINITE_MUSHROOM": 0.925
+          },
+          "witness_frac": 1.0,
+          "mean_redundancy": 2.49
+        }
+      ],
+      [
+        {
+          "M": 1,
+          "p_expand": 0.9,
+          "fracs": {
+            "DEAD_EGG": 0.825,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.175,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.225,
+          "mean_redundancy": 0.54
+        },
+        {
+          "M": 2,
+          "p_expand": 0.9,
+          "fracs": {
+            "DEAD_EGG": 0.525,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.475,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.475,
+          "mean_redundancy": 0.985
+        },
+        {
+          "M": 3,
+          "p_expand": 0.9,
+          "fracs": {
+            "DEAD_EGG": 0.425,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.55,
+            "INFINITE_MUSHROOM": 0.025
+          },
+          "witness_frac": 0.6,
+          "mean_redundancy": 1.245
+        },
+        {
+          "M": 4,
+          "p_expand": 0.9,
+          "fracs": {
+            "DEAD_EGG": 0.225,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.725,
+            "INFINITE_MUSHROOM": 0.05
+          },
+          "witness_frac": 0.675,
+          "mean_redundancy": 1.344
+        },
+        {
+          "M": 5,
+          "p_expand": 0.9,
+          "fracs": {
+            "DEAD_EGG": 0.1,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.725,
+            "INFINITE_MUSHROOM": 0.175
+          },
+          "witness_frac": 0.95,
+          "mean_redundancy": 1.567
+        },
+        {
+          "M": 6,
+          "p_expand": 0.9,
+          "fracs": {
+            "DEAD_EGG": 0.1,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.525,
+            "INFINITE_MUSHROOM": 0.375
+          },
+          "witness_frac": 0.925,
+          "mean_redundancy": 1.668
+        },
+        {
+          "M": 8,
+          "p_expand": 0.9,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.475,
+            "INFINITE_MUSHROOM": 0.525
+          },
+          "witness_frac": 1.0,
+          "mean_redundancy": 1.943
+        },
+        {
+          "M": 10,
+          "p_expand": 0.9,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.4,
+            "INFINITE_MUSHROOM": 0.6
+          },
+          "witness_frac": 1.0,
+          "mean_redundancy": 1.989
+        },
+        {
+          "M": 12,
+          "p_expand": 0.9,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.2,
+            "INFINITE_MUSHROOM": 0.8
+          },
+          "witness_frac": 1.0,
+          "mean_redundancy": 2.159
+        }
+      ],
+      [
+        {
+          "M": 1,
+          "p_expand": 1.0,
+          "fracs": {
+            "DEAD_EGG": 0.875,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.125,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.175,
+          "mean_redundancy": 0.625
+        },
+        {
+          "M": 2,
+          "p_expand": 1.0,
+          "fracs": {
+            "DEAD_EGG": 0.6,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.4,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.425,
+          "mean_redundancy": 0.809
+        },
+        {
+          "M": 3,
+          "p_expand": 1.0,
+          "fracs": {
+            "DEAD_EGG": 0.3,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.7,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.675,
+          "mean_redundancy": 1.238
+        },
+        {
+          "M": 4,
+          "p_expand": 1.0,
+          "fracs": {
+            "DEAD_EGG": 0.2,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.8,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.625,
+          "mean_redundancy": 1.383
+        },
+        {
+          "M": 5,
+          "p_expand": 1.0,
+          "fracs": {
+            "DEAD_EGG": 0.075,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.925,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.85,
+          "mean_redundancy": 1.529
+        },
+        {
+          "M": 6,
+          "p_expand": 1.0,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 1.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 0.95,
+          "mean_redundancy": 1.533
+        },
+        {
+          "M": 8,
+          "p_expand": 1.0,
+          "fracs": {
+            "DEAD_EGG": 0.025,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.975,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 1.0,
+          "mean_redundancy": 1.671
+        },
+        {
+          "M": 10,
+          "p_expand": 1.0,
+          "fracs": {
+            "DEAD_EGG": 0.025,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 0.975,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 1.0,
+          "mean_redundancy": 1.731
+        },
+        {
+          "M": 12,
+          "p_expand": 1.0,
+          "fracs": {
+            "DEAD_EGG": 0.0,
+            "FINITE_MUSHROOM": 0.0,
+            "PURE_JET": 1.0,
+            "INFINITE_MUSHROOM": 0.0
+          },
+          "witness_frac": 1.0,
+          "mean_redundancy": 1.856
+        }
+      ]
+    ]
+  },
+  "exp3_symbolic_raf_vs_caf": {
+    "L": 6,
+    "rule_len": 3,
+    "food_size": 3,
+    "n_trials": 60,
+    "curves": [
+      {
+        "enzyme_len": 4,
+        "peak_dormant_raf": {
+          "p": 0.1333,
+          "M": 2
+        },
+        "points": [
+          {
+            "M": 2,
+            "p_raf": 0.75,
+            "p_caf": 0.6167,
+            "p_dormant_raf": 0.1333,
+            "mean_raf_size": 9.11
+          },
+          {
+            "M": 4,
+            "p_raf": 0.9667,
+            "p_caf": 0.8667,
+            "p_dormant_raf": 0.1,
+            "mean_raf_size": 37.55
+          },
+          {
+            "M": 6,
+            "p_raf": 1.0,
+            "p_caf": 0.9,
+            "p_dormant_raf": 0.1,
+            "mean_raf_size": 47.9
+          },
+          {
+            "M": 8,
+            "p_raf": 1.0,
+            "p_caf": 0.9667,
+            "p_dormant_raf": 0.0333,
+            "mean_raf_size": 56.78
+          },
+          {
+            "M": 10,
+            "p_raf": 1.0,
+            "p_caf": 0.95,
+            "p_dormant_raf": 0.05,
+            "mean_raf_size": 60.33
+          },
+          {
+            "M": 12,
+            "p_raf": 1.0,
+            "p_caf": 1.0,
+            "p_dormant_raf": 0.0,
+            "mean_raf_size": 63.12
+          },
+          {
+            "M": 16,
+            "p_raf": 1.0,
+            "p_caf": 0.9833,
+            "p_dormant_raf": 0.0167,
+            "mean_raf_size": 63.6
+          },
+          {
+            "M": 20,
+            "p_raf": 1.0,
+            "p_caf": 0.9833,
+            "p_dormant_raf": 0.0167,
+            "mean_raf_size": 63.85
+          },
+          {
+            "M": 26,
+            "p_raf": 1.0,
+            "p_caf": 1.0,
+            "p_dormant_raf": 0.0,
+            "mean_raf_size": 63.95
+          },
+          {
+            "M": 32,
+            "p_raf": 1.0,
+            "p_caf": 1.0,
+            "p_dormant_raf": 0.0,
+            "mean_raf_size": 63.98
+          }
+        ]
+      },
+      {
+        "enzyme_len": 5,
+        "peak_dormant_raf": {
+          "p": 0.3667,
+          "M": 4
+        },
+        "points": [
+          {
+            "M": 2,
+            "p_raf": 0.4833,
+            "p_caf": 0.3,
+            "p_dormant_raf": 0.1833,
+            "mean_raf_size": 7.24
+          },
+          {
+            "M": 4,
+            "p_raf": 0.8333,
+            "p_caf": 0.4667,
+            "p_dormant_raf": 0.3667,
+            "mean_raf_size": 34.44
+          },
+          {
+            "M": 6,
+            "p_raf": 0.95,
+            "p_caf": 0.6,
+            "p_dormant_raf": 0.35,
+            "mean_raf_size": 48.53
+          },
+          {
+            "M": 8,
+            "p_raf": 0.9833,
+            "p_caf": 0.75,
+            "p_dormant_raf": 0.2333,
+            "mean_raf_size": 59.98
+          },
+          {
+            "M": 10,
+            "p_raf": 1.0,
+            "p_caf": 0.9167,
+            "p_dormant_raf": 0.0833,
+            "mean_raf_size": 60.98
+          },
+          {
+            "M": 12,
+            "p_raf": 1.0,
+            "p_caf": 0.8167,
+            "p_dormant_raf": 0.1833,
+            "mean_raf_size": 63.25
+          },
+          {
+            "M": 16,
+            "p_raf": 1.0,
+            "p_caf": 0.9333,
+            "p_dormant_raf": 0.0667,
+            "mean_raf_size": 63.83
+          },
+          {
+            "M": 20,
+            "p_raf": 1.0,
+            "p_caf": 0.8667,
+            "p_dormant_raf": 0.1333,
+            "mean_raf_size": 63.7
+          },
+          {
+            "M": 26,
+            "p_raf": 1.0,
+            "p_caf": 1.0,
+            "p_dormant_raf": 0.0,
+            "mean_raf_size": 63.95
+          },
+          {
+            "M": 32,
+            "p_raf": 1.0,
+            "p_caf": 1.0,
+            "p_dormant_raf": 0.0,
+            "mean_raf_size": 64.0
+          }
+        ]
+      },
+      {
+        "enzyme_len": 6,
+        "peak_dormant_raf": {
+          "p": 0.6833,
+          "M": 6
+        },
+        "points": [
+          {
+            "M": 2,
+            "p_raf": 0.1333,
+            "p_caf": 0.05,
+            "p_dormant_raf": 0.0833,
+            "mean_raf_size": 6.38
+          },
+          {
+            "M": 4,
+            "p_raf": 0.35,
+            "p_caf": 0.2,
+            "p_dormant_raf": 0.15,
+            "mean_raf_size": 23.57
+          },
+          {
+            "M": 6,
+            "p_raf": 0.8333,
+            "p_caf": 0.15,
+            "p_dormant_raf": 0.6833,
+            "mean_raf_size": 46.96
+          },
+          {
+            "M": 8,
+            "p_raf": 0.8833,
+            "p_caf": 0.3,
+            "p_dormant_raf": 0.5833,
+            "mean_raf_size": 56.06
+          },
+          {
+            "M": 10,
+            "p_raf": 1.0,
+            "p_caf": 0.3667,
+            "p_dormant_raf": 0.6333,
+            "mean_raf_size": 60.45
+          },
+          {
+            "M": 12,
+            "p_raf": 0.9833,
+            "p_caf": 0.4,
+            "p_dormant_raf": 0.5833,
+            "mean_raf_size": 62.73
+          },
+          {
+            "M": 16,
+            "p_raf": 1.0,
+            "p_caf": 0.4333,
+            "p_dormant_raf": 0.5667,
+            "mean_raf_size": 63.75
+          },
+          {
+            "M": 20,
+            "p_raf": 1.0,
+            "p_caf": 0.5,
+            "p_dormant_raf": 0.5,
+            "mean_raf_size": 63.9
+          },
+          {
+            "M": 26,
+            "p_raf": 1.0,
+            "p_caf": 0.7333,
+            "p_dormant_raf": 0.2667,
+            "mean_raf_size": 63.95
+          },
+          {
+            "M": 32,
+            "p_raf": 1.0,
+            "p_caf": 0.7833,
+            "p_dormant_raf": 0.2167,
+            "mean_raf_size": 63.98
+          }
+        ]
+      }
+    ]
+  },
+  "exp4_leaky_egg_invasion": {
+    "lhs_len": 3,
+    "p_expand": 0.55,
+    "enzyme_len": 4,
+    "n_trials": 80,
+    "peak_leaky": {
+      "p_cond": 1.0,
+      "M": 28
+    },
+    "points": [
+      {
+        "M": 2,
+        "n_eggs": 78,
+        "p_base_egg": 0.975,
+        "p_immune_given_egg": 0.6923,
+        "p_switching_given_egg": 0.2949,
+        "p_leaky_given_egg": 0.0128
+      },
+      {
+        "M": 4,
+        "n_eggs": 66,
+        "p_base_egg": 0.825,
+        "p_immune_given_egg": 0.4697,
+        "p_switching_given_egg": 0.3636,
+        "p_leaky_given_egg": 0.1667
+      },
+      {
+        "M": 6,
+        "n_eggs": 63,
+        "p_base_egg": 0.7875,
+        "p_immune_given_egg": 0.4127,
+        "p_switching_given_egg": 0.3968,
+        "p_leaky_given_egg": 0.1905
+      },
+      {
+        "M": 8,
+        "n_eggs": 38,
+        "p_base_egg": 0.475,
+        "p_immune_given_egg": 0.2368,
+        "p_switching_given_egg": 0.4211,
+        "p_leaky_given_egg": 0.3421
+      },
+      {
+        "M": 12,
+        "n_eggs": 35,
+        "p_base_egg": 0.4375,
+        "p_immune_given_egg": 0.3143,
+        "p_switching_given_egg": 0.1714,
+        "p_leaky_given_egg": 0.5143
+      },
+      {
+        "M": 16,
+        "n_eggs": 20,
+        "p_base_egg": 0.25,
+        "p_immune_given_egg": 0.1,
+        "p_switching_given_egg": 0.2,
+        "p_leaky_given_egg": 0.7
+      },
+      {
+        "M": 20,
+        "n_eggs": 12,
+        "p_base_egg": 0.15,
+        "p_immune_given_egg": 0.3333,
+        "p_switching_given_egg": 0.0,
+        "p_leaky_given_egg": 0.6667
+      },
+      {
+        "M": 28,
+        "n_eggs": 9,
+        "p_base_egg": 0.1125,
+        "p_immune_given_egg": 0.0,
+        "p_switching_given_egg": 0.0,
+        "p_leaky_given_egg": 1.0
+      },
+      {
+        "M": 36,
+        "n_eggs": 4,
+        "p_base_egg": 0.05,
+        "p_immune_given_egg": 0.0,
+        "p_switching_given_egg": 0.0,
+        "p_leaky_given_egg": 1.0
+      }
+    ]
+  }
+}
